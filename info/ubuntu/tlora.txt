@@ -13,7 +13,8 @@ Bus 001 Device 002: ID 8087:8008 Intel Corp.
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-(venv) mikekinney@top:~/Meshtastic-python/info/ubuntu$ lsusb -d 1a86: -v
+
+$ lsusb -d 1a86: -v
 
 Bus 001 Device 099: ID 1a86:55d4 QinHeng Electronics
 Couldn't open device, some information will be missing
